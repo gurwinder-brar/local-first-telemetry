@@ -1,0 +1,24 @@
+#build directory
+build/
+
+#compiled files
+*.o
+*.out
+telemetry_app
+
+#generated telemetry data
+telemetry.bin
+
+#CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+#VS Code configuration
+.vscode/
+
+
+#private files:
+generalDesciption.txt
+LocalFirstTelemetryProject.txt

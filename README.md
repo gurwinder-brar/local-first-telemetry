@@ -57,7 +57,7 @@ The system has following components:
 - STL
 - Binary File I/O
 
-**Buildnig the  project**
+**Building the  project**
 
 cmake -S . -B build
 
